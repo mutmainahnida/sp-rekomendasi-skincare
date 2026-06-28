@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "eval": "vite-node apps/api/src/application/recommend/run-eval.ts"
   },
   "devDependencies": {
     "typescript": "^5.6.3",
