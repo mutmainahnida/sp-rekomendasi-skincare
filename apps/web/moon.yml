@@ -1,0 +1,22 @@
+$schema: "https://moonrepo.dev/schemas/project.json"
+
+language: typescript
+type: application
+
+dependsOn:
+  - api
+
+tasks:
+  dev:
+    command: "pnpm dev"
+    local: true
+  build:
+    command: "pnpm build"
+    inputs:
+      - "src/**/*.ts"
+      - "src/**/*.tsx"
+  typecheck:
+    command: "pnpm typecheck"
+    inputs:
+      - "src/**/*.ts"
+      - "src/**/*.tsx"
